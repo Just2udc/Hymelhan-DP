@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " 1 ",
+    "121",
+    " 1 "
+  ],
+  "key": {
+    "1": "minecraft:blackstone",
+    "2": "minecraft:gilded_blackstone"
+  },
+  "result": {
+    "id": "minecraft:netherite_scrap"
+  }
+}

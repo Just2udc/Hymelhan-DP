@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "1"
+  ],
+  "key": {
+    "1": "minecraft:ancient_debris"
+  },
+  "result": {
+    "id": "minecraft:netherite_scrap",
+    "count": 4
+  }
+}

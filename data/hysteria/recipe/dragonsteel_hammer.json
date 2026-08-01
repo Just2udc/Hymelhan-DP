@@ -1,0 +1,37 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "   ",
+    "111",
+    " 2 "
+  ],
+  "key": {
+    "1": "minecraft:netherite_ingot",
+    "2": "stick"
+  },
+  "result": {
+    "id": "minecraft:netherite_pickaxe",
+    "components": {
+      "minecraft:custom_name": "{\"italic\":false,\"text\":\"Dragonsteel Hammer\"}",
+      "minecraft:tool": {
+        "rules": [
+          {
+            "blocks": "#minecraft:mineable/shovel"
+          },
+          {
+            "blocks": "#minecraft:mineable/pickaxe",
+            "correct_for_drops": true
+          },
+          {
+            "blocks": "#minecraft:mineable/axe"
+          }
+        ],
+        "default_mining_speed": 9,
+        "damage_per_block": 5
+      },
+      "minecraft:item_model": "netherite_hammer"
+    },
+    "count": 1
+  }
+}

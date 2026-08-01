@@ -1,0 +1,1 @@
+$execute at @a[tag=grappletarget] run data merge entity @e[tag=grapplechain,limit=1,sort=nearest] {block_state: {Name: "minecraft:chain", Properties: {axis: "z", waterlogged: "false"}}, transformation: {left_rotation: [0.0f, 0.0f, 0.0f, 1.0f], right_rotation: [0.0f, 0.0f, 0.0f, 1.0f], scale: [1.0f, 1.0f, $(grapple_length).0f], translation: [-0.5f, -0.5f, 0.0f]}}

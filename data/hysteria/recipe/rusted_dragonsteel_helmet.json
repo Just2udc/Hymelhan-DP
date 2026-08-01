@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "111",
+    "1 1"
+  ],
+  "key": {
+    "1": "minecraft:netherite_scrap"
+  },
+  "result": {
+    "id": "minecraft:netherite_helmet",
+    "components": {
+      "minecraft:custom_name": "{\"italic\":false,\"text\":\"Rusted Dragonsteel Helmet\"}",
+      "minecraft:item_model": "netherite_scrap_helmet",
+      "minecraft:max_damage": 50,
+      "equippable": {"slot": "head","asset_id": "netherite_scrap","equip_sound":"item.armor.equip_netherite"}
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " 1 ",
+    " 2 ",
+    " 2 "
+  ],
+  "key": {
+    "1": "minecraft:netherite_scrap",
+    "2": "stick"
+  },
+  "result": {
+    "id": "minecraft:netherite_shovel",
+    "components": {
+      "minecraft:custom_name": "{\"italic\":false,\"text\":\"Rusted Dragonsteel Shovel\"}",
+      "minecraft:item_model": "netherite_scrap_shovel",
+      "minecraft:max_damage": 50
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    " 1 ",
+    " 1 ",
+    "12 "
+  ],
+  "key": {
+    "1": "minecraft:netherite_ingot",
+    "2": "stick"
+  },
+  "result": {
+    "id": "minecraft:netherite_sword",
+    "components": {
+      "minecraft:custom_name": "{\"italic\":false,\"text\":\"Dragonsteel Longsword\"}",
+      "minecraft:attribute_modifiers": {
+        "modifiers": [
+          {
+            "type": "minecraft:attack_damage",
+            "id": "attack_damage",
+            "amount": 10,
+            "operation": "add_value",
+            "slot": "mainhand"
+          },
+          {
+            "type": "minecraft:attack_speed",
+            "id": "attack_speed",
+            "amount": -3.5,
+            "operation": "add_value",
+            "slot": "mainhand"
+          },
+          {
+            "type": "minecraft:entity_interaction_range",
+            "id": "entity_interaction_range",
+            "amount": 1.5,
+            "operation": "add_value",
+            "slot": "mainhand"
+          },
+          {
+            "type": "minecraft:sweeping_damage_ratio",
+            "id": "sweeping_damage_ratio",
+            "amount": 100,
+            "operation": "add_value",
+            "slot": "mainhand"
+          }
+        ],
+        "show_in_tooltip": false
+      },
+      "minecraft:lore": [
+        "{\"text\":\"\"}",
+        "{\"italic\":false,\"color\":\"gray\",\"text\":\"When in Main Hand:\"}",
+        "{\"italic\":false,\"color\":\"dark_green\",\"text\":\" 10 Attack Damage\"}",
+        "{\"italic\":false,\"color\":\"dark_green\",\"text\":\" 0.5 Attack Speed\"}",
+        "{\"italic\":false,\"color\":\"dark_green\",\"text\":\" 4.5 Attack Range\"}"
+      ],
+      "minecraft:item_model": "netherite_longsword"
+    },
+    "count": 1
+  }
+}

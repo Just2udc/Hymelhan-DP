@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "111",
+    " 2 ",
+    " 2 "
+  ],
+  "key": {
+    "1": "minecraft:netherite_scrap",
+    "2": "stick"
+  },
+  "result": {
+    "id": "minecraft:netherite_pickaxe",
+    "components": {
+      "minecraft:custom_name": "{\"italic\":false,\"text\":\"Rusted Dragonsteel Pickaxe\"}",
+      "minecraft:item_model": "netherite_scrap_pickaxe",
+      "minecraft:max_damage": 50
+    }
+  }
+}

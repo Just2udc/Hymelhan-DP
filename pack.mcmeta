@@ -1,0 +1,21 @@
+{
+  "pack": {
+    "pack_format": 48,
+    "description": "The main datapack for the Hysteria adventure map!"
+  },
+	"filter": {
+		"block": [{
+			"namespace": "minecraft",
+			"path": "recipe/dark_prismarine.json"
+		},{
+			"namespace": "minecraft",
+			"path": "recipe/prismarine_bricks.json"
+		},{
+			"namespace": "minecraft",
+			"path": "recipe/sea_lantern.json"
+		},{
+			"namespace": "minecraft",
+			"path": "recipe/netherite"
+		}]
+	}
+}

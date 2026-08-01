@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "11 ",
+    "12 ",
+    " 2 "
+  ],
+  "key": {
+    "1": "minecraft:netherite_scrap",
+    "2": "stick"
+  },
+  "result": {
+    "id": "minecraft:netherite_axe",
+    "components": {
+      "minecraft:custom_name": "{\"italic\":false,\"text\":\"Rusted Dragonsteel Axe\"}",
+      "minecraft:item_model": "netherite_scrap_axe",
+      "minecraft:max_damage": 50
+    }
+  }
+}

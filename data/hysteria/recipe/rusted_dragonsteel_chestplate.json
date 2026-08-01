@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "1 1",
+    "111",
+    "111"
+  ],
+  "key": {
+    "1": "minecraft:netherite_scrap"
+  },
+  "result": {
+    "id": "minecraft:netherite_chestplate",
+    "components": {
+      "minecraft:custom_name": "{\"italic\":false,\"text\":\"Rusted Dragonsteel Chestplate\"}",
+      "minecraft:item_model": "netherite_scrap_chestplate",
+      "minecraft:max_damage": 50,
+      "equippable": {"slot": "chest","asset_id": "netherite_scrap","equip_sound":"item.armor.equip_netherite"}
+    }
+  }
+}

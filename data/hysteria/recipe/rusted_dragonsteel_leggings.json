@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "111",
+    "1 1",
+    "1 1"
+  ],
+  "key": {
+    "1": "minecraft:netherite_scrap"
+  },
+  "result": {
+    "id": "minecraft:netherite_leggings",
+    "components": {
+      "minecraft:custom_name": "{\"italic\":false,\"text\":\"Rusted Dragonsteel Leggings\"}",
+      "minecraft:item_model": "netherite_scrap_leggings",
+      "minecraft:max_damage": 50,
+      "equippable": {"slot": "legs","asset_id": "netherite_scrap","equip_sound":"item.armor.equip_netherite"}
+    }
+  }
+}

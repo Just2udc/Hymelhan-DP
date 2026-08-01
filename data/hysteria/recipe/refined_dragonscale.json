@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "111",
+    "121",
+    "111"
+  ],
+  "key": {
+    "1": "minecraft:prismarine",
+    "2": "minecraft:prismarine_shard"
+  },
+  "result": {
+    "id": "minecraft:prismarine_bricks",
+    "count": 3
+  }
+}
